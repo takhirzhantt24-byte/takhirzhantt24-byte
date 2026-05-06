@@ -1,0 +1,24 @@
+{
+  "name": "takhirzhantt24-byte",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/takhirzhantt24-byte/takhirzhantt24-byte.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/takhirzhantt24-byte/takhirzhantt24-byte/issues"
+  },
+  "homepage": "https://github.com/takhirzhantt24-byte/takhirzhantt24-byte#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
